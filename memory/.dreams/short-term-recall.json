@@ -1,0 +1,4854 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-22T06:19:45.738Z",
+  "entries": {
+    "memory:memory/2026-02-24-0730.md:1:6": {
+      "key": "memory:memory/2026-02-24-0730.md:1:6",
+      "path": "memory/2026-02-24-0730.md",
+      "startLine": 1,
+      "endLine": 6,
+      "source": "memory",
+      "snippet": "# Session: 2026-02-24 07:30:04 UTC - **Session Key**: agent:main:main - **Session ID**: 0b4166c8-1606-4623-acf1-17482747d661 - **Source**: webchat",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.6405270438464976,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-20T08:18:33.761Z",
+      "lastRecalledAt": "2026-05-21T03:00:37.662Z",
+      "queryHashes": [
+        "dd94703fe751",
+        "7c0bdc940a13"
+      ],
+      "recallDays": [
+        "2026-05-20",
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "2026-02-24-0730.md",
+        "utc",
+        "key",
+        "agent:main:main",
+        "0b4166c8",
+        "acf1",
+        "17482747d661",
+        "source"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:3:5": {
+      "key": "memory:memory/2026-05-20-1604.md:3:5",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 3,
+      "endLine": 5,
+      "source": "memory",
+      "snippet": "Session: 2026-05-20 ~16:00-20:30 UTC: **Session Key**: agent:main:telegram:direct:1839693452; **Usuario**: Manuel Benitez (@joseman30); **Canal**: Telegram directo",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "2026-05-20-1604.md",
+        "00-20",
+        "utc",
+        "key",
+        "agent:main:telegram:direct",
+        "usuario",
+        "manuel",
+        "benitez"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:10:12": {
+      "key": "memory:memory/2026-05-20-1604.md:10:12",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 10,
+      "endLine": 12,
+      "source": "memory",
+      "snippet": "Contexto disponible: DeepSeek V4 Flash: 1M de tokens de contexto; DeepSeek V4 Pro: 1M de tokens (fallback); Se explicó el uso actual (2% en sesión nueva)",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "2026-05-20-1604.md",
+        "contexto",
+        "disponible",
+        "deepseek",
+        "flash",
+        "tokens",
+        "pro",
+        "fallback"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:15:17": {
+      "key": "memory:memory/2026-05-20-1604.md:15:17",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 15,
+      "endLine": 17,
+      "source": "memory",
+      "snippet": "Creación de agentes en OpenClaw: Explicado que NO necesita otro workspace ni otro bot de Telegram; Un solo gateway puede tener múltiples agentes con prompts, herramientas y modelos distintos; Manuel quiere 2 agentes con actividades recurrentes diarias (pendiente definir detalles)",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "gateway",
+        "2026-05-20-1604.md",
+        "creación",
+        "agentes",
+        "openclaw",
+        "explicado",
+        "necesita",
+        "otro"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:20:23": {
+      "key": "memory:memory/2026-05-20-1604.md:20:23",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 20,
+      "endLine": 23,
+      "source": "memory",
+      "snippet": "Skills de OpenAI Codex: Se investigó https://github.com/openai/skills; Son skills para Codex, NO compatibles con OpenClaw; OpenClaw tiene su propio formato (SKILL.md); Se analizaron las skills curated que serían útiles para ecommerce/marketing",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "openai",
+        "2026-05-20-1604.md",
+        "github.com/openai/skills",
+        "skill.md",
+        "ecommerce/marketing",
+        "skills",
+        "codex",
+        "investigó"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:26:29": {
+      "key": "memory:memory/2026-05-20-1604.md:26:29",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 26,
+      "endLine": 29,
+      "source": "memory",
+      "snippet": "Script de reinicio: Se encontró `scripts/update-openclaw.sh` (creado en sesión anterior); Se mejoró creando `scripts/restart-gateway.sh` con:; Backup automático de config; Health check pre/post",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "backup",
+        "gateway",
+        "2026-05-20-1604.md",
+        "scripts/update-openclaw.sh",
+        "scripts/restart-gateway.sh",
+        "pre/post",
+        "script",
+        "reinicio"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:30:33": {
+      "key": "memory:memory/2026-05-20-1604.md:30:33",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 30,
+      "endLine": 33,
+      "source": "memory",
+      "snippet": "Script de reinicio: Rollback automático si falla; Preservación de sesiones activas; Verificación de modelo DeepSeek post-reinicio; Notificaciones detalladas",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "2026-05-20-1604.md",
+        "post-reinicio",
+        "script",
+        "reinicio",
+        "rollback",
+        "automático",
+        "falla",
+        "preservación"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:36:38": {
+      "key": "memory:memory/2026-05-20-1604.md:36:38",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 36,
+      "endLine": 38,
+      "source": "memory",
+      "snippet": "Sistema de planificación: Se creó `PLAN.md` — workflow plan-first como Codex/Claude Code; Para cambios complejos se genera plan antes de ejecutar; Estados: Propuesto → Aprobado → Ejecutando → Completado/Rollback",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "2026-05-20-1604.md",
+        "plan.md",
+        "plan-first",
+        "codex/claude",
+        "completado/rollback",
+        "sistema",
+        "planificación",
+        "creó"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:41:43": {
+      "key": "memory:memory/2026-05-20-1604.md:41:43",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 41,
+      "endLine": 43,
+      "source": "memory",
+      "snippet": "Configuración de modelos: Se eliminaron deepseek-chat (16K ctx) y deepseek-reasoner (obsoletos); Solo quedan V4 Flash (primario) y V4 Pro (fallback); Se corrigió el problema de sesiones cayendo al modelo equivocado",
+      "recallCount": 0,
+      "dailyCount": 2,
+      "groundedCount": 0,
+      "totalScore": 1.24,
+      "maxScore": 0.62,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "d633e8f17da8"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "configuración",
+        "2026-05-20-1604.md",
+        "deepseek-chat",
+        "deepseek-reasoner",
+        "modelos",
+        "eliminaron",
+        "deepseek",
+        "chat"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:1:1": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:1:1",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 1,
+      "endLine": 1,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:2:2": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:2:2",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 2,
+      "endLine": 2,
+      "source": "memory",
+      "snippet": "User: hay que reiniciar el gateway o servicios ?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "hay",
+        "reiniciar",
+        "servicios"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:3:3": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:3:3",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 3,
+      "endLine": 3,
+      "source": "memory",
+      "snippet": "Assistant: Let me check the current session context and config to understand what's going on.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "let",
+        "check",
+        "current",
+        "context",
+        "config",
+        "understand",
+        "what's",
+        "going"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:4:4": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:4:4",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 4,
+      "endLine": 4,
+      "source": "memory",
+      "snippet": "Assistant: Veo que los mensajes anteriores se cortaron. Déjame entender bien el contexto completo: 1. Preguntaste cómo ingresar al dashboard de OpenClaw 2. Mandaste un audio 3. Dijiste que la idea es tener todo desde Telegram 4. Me pediste que busque en internet y me configure co",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "veo",
+        "mensajes",
+        "anteriores",
+        "cortaron",
+        "déjame",
+        "entender",
+        "bien",
+        "contexto"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:5:5": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:5:5",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 5,
+      "endLine": 5,
+      "source": "memory",
+      "snippet": "Assistant: Now let me check if there are any memory files or skills already configured with marketing/ecommerce context.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "marketing/ecommerce",
+        "now",
+        "let",
+        "check",
+        "any",
+        "skills",
+        "already",
+        "configured"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:6:6": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:6:6",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 6,
+      "endLine": 6,
+      "source": "memory",
+      "snippet": "Assistant: Bien, veo el panorama completo. Respondiendo a tus puntos: **1. Dashboard de OpenClaw** El dashboard/web UI está en: `http://localhost:13989` (o `http://127.0.0.1:13989`). También veo que tienes habilitado un tunnel Tailscale: `https://openclaw.tail607f49.ts.net`. Pued",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "dashboard/web",
+        "127.0.0.1",
+        "openclaw.tail607f49.ts.net",
+        "bien",
+        "veo",
+        "panorama",
+        "completo",
+        "respondiendo"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:7:7": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:7:7",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 7,
+      "endLine": 7,
+      "source": "memory",
+      "snippet": "Assistant: restart. --- Dicho eso: quieres que busque en internet y me configure como un **agente de asistencia personal avanzado para marketing y ecommerce**. ¿Me confirmas qué tipo de cosas necesitas? Por ejemplo: - ¿Integraciones con plataformas de ecommerce (Shopify, WooComme",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "restart",
+        "dicho",
+        "eso",
+        "quieres",
+        "busque",
+        "internet",
+        "configure",
+        "agente"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:8:8": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:8:8",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 8,
+      "endLine": 8,
+      "source": "memory",
+      "snippet": "Assistant: Bien, veo el panorama completo. Respondiendo a tus puntos: **1. Dashboard de OpenClaw** El dashboard/web UI está en: `http://localhost:13989` (o `http://127.0.0.1:13989`). También veo que tienes habilitado un tunnel Tailscale: `https://openclaw.tail607f49.ts.net`. Pued",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "dashboard/web",
+        "127.0.0.1",
+        "openclaw.tail607f49.ts.net",
+        "bien",
+        "veo",
+        "panorama",
+        "completo",
+        "respondiendo"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:9:9": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:9:9",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 9,
+      "endLine": 9,
+      "source": "memory",
+      "snippet": "Assistant: restart. --- Dicho eso: quieres que busque en internet y me configure como un **agente de asistencia personal avanzado para marketing y ecommerce**. ¿Me confirmas qué tipo de cosas necesitas? Por ejemplo: - ¿Integraciones con plataformas de ecommerce (Shopify, WooComme",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "restart",
+        "dicho",
+        "eso",
+        "quieres",
+        "busque",
+        "internet",
+        "configure",
+        "agente"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:10:10": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:10:10",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 10,
+      "endLine": 10,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:11:11": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:11:11",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 11,
+      "endLine": 11,
+      "source": "memory",
+      "snippet": "User: Benitez: verifica que ya tengas ese cambio o hay que reiniciar el gateway o servicios ? Revisa toda la instancia o workspace porque estamos siempre iniciando una sesion nueva con bajo contexto en lugar de iniciar en la sesion main que veo que dice 1M de contexto",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "benitez",
+        "verifica",
+        "tengas",
+        "ese",
+        "cambio",
+        "hay",
+        "reiniciar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:12:12": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:12:12",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 12,
+      "endLine": 12,
+      "source": "memory",
+      "snippet": "Assistant: Tienes toda la razón — revisemos la sesión actual, el historial y el estado completo para entender qué está pasando con el contexto.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "tienes",
+        "toda",
+        "razón",
+        "revisemos",
+        "sesión",
+        "actual",
+        "historial",
+        "estado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:13:13": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:13:13",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 13,
+      "endLine": 13,
+      "source": "memory",
+      "snippet": "Assistant: Ahí está el problema clave: **Context: 27k/16k (167%)** — estás usando deepseek-chat que solo tiene 16k de contexto, y la sesión ya está al 167%, lo que forzó truncamiento/compatibilidad. Por eso pierdes contexto entre mensajes. El modelo configurado en el agent es `de",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "27k/16k",
+        "deepseek-chat",
+        "truncamiento/compatibilidad",
+        "ahí",
+        "está",
+        "problema",
+        "clave",
+        "context"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:14:14": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:14:14",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 14,
+      "endLine": 14,
+      "source": "memory",
+      "snippet": "Assistant: Perfecto, ya veo todo claro. Hay **dos problemas** graves: 1. **Modelo incorrecto en esta sesión**: El agent tiene configurado `deepseek/deepseek-v4-flash` (1M contexto), pero esta conversación se disparó con `deepseek/deepseek-chat` (16k contexto). Por eso el contexto",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-chat",
+        "perfecto",
+        "veo",
+        "todo",
+        "claro",
+        "hay",
+        "dos"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:15:15": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:15:15",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 15,
+      "endLine": 15,
+      "source": "memory",
+      "snippet": "Assistant: ⚠️ Context limit exceeded. I've reset our conversation to start fresh - please try again. To prevent this, increase your compaction buffer by setting `agents.defaults.compaction.reserveTokensFloor` to 20000 or higher in your config.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "context",
+        "limit",
+        "exceeded",
+        "i've",
+        "reset",
+        "conversation",
+        "start",
+        "fresh"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:16:16": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:16:16",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 16,
+      "endLine": 16,
+      "source": "memory",
+      "snippet": "User: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "ingreso",
+        "dashboard",
+        "puedo",
+        "cambiar",
+        "algunos",
+        "parametros",
+        "necesito",
+        "ingresar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:17:17": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:17:17",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 17,
+      "endLine": 17,
+      "source": "memory",
+      "snippet": "Assistant: Ya veo. El dashboard de OpenClaw es la interfaz web de administración (Control UI). **Para acceder:** Ejecutá este comando en la terminal de tu servidor donde corre OpenClaw: ```bash openclaw dashboard ``` Eso debería abrir el navegador automáticamente o copiar el link",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "veo",
+        "dashboard",
+        "openclaw",
+        "interfaz",
+        "web",
+        "administración",
+        "control",
+        "acceder"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:18:18": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:18:18",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 18,
+      "endLine": 18,
+      "source": "memory",
+      "snippet": "Assistant: config get gateway.auth.token ``` o si no hay token configurado: ```bash openclaw doctor --generate-gateway-token ``` ¿Tenés acceso al servidor por terminal? Si me decís si es local o remoto te ayudo más preciso.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "gateway.auth.token",
+        "generate-gateway-token",
+        "config",
+        "get",
+        "hay",
+        "token",
+        "configurado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:19:19": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:19:19",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 19,
+      "endLine": 19,
+      "source": "memory",
+      "snippet": "Assistant: Ya veo. El dashboard de OpenClaw es la interfaz web de administración (Control UI). **Para acceder:** Ejecutá este comando en la terminal de tu servidor donde corre OpenClaw: ```bash openclaw dashboard ``` Eso debería abrir el navegador automáticamente o copiar el link",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "veo",
+        "dashboard",
+        "openclaw",
+        "interfaz",
+        "web",
+        "administración",
+        "control",
+        "acceder"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:20:20": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:20:20",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 20,
+      "endLine": 20,
+      "source": "memory",
+      "snippet": "Assistant: config get gateway.auth.token ``` o si no hay token configurado: ```bash openclaw doctor --generate-gateway-token ``` ¿Tenés acceso al servidor por terminal? Si me decís si es local o remoto te ayudo más preciso.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "gateway.auth.token",
+        "generate-gateway-token",
+        "config",
+        "get",
+        "hay",
+        "token",
+        "configurado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:21:21": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:21:21",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 21,
+      "endLine": 21,
+      "source": "memory",
+      "snippet": "User: cuanto tienes de contexto disponible ?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "cuanto",
+        "tienes",
+        "contexto",
+        "disponible"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:22:22": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:22:22",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 22,
+      "endLine": 22,
+      "source": "memory",
+      "snippet": "Assistant: Hasta 1 millón de tokens de contexto total. Ahorita voy apenas al 2% (20k tokens usados de 1M), así que estoy sobrado. Para que te hagas una idea, 1M tokens es suficiente para procesar novelas enteras (como 3 veces el Quijote), repos enormes de código, o conversaciones",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "hasta",
+        "millón",
+        "tokens",
+        "contexto",
+        "total",
+        "ahorita",
+        "voy",
+        "apenas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:23:23": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:23:23",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 23,
+      "endLine": 23,
+      "source": "memory",
+      "snippet": "Assistant: Hasta 1 millón de tokens de contexto total. Ahorita voy apenas al 2% (20k tokens usados de 1M), así que estoy sobrado. Para que te hagas una idea, 1M tokens es suficiente para procesar novelas enteras (como 3 veces el Quijote), repos enormes de código, o conversaciones",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "hasta",
+        "millón",
+        "tokens",
+        "contexto",
+        "total",
+        "ahorita",
+        "voy",
+        "apenas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:24:24": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:24:24",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 24,
+      "endLine": 24,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #513 Wed 2026-05-20 16:05 UTC Manuel Benitez: cuanto tienes de contexto disponible ? Buenas preguntas. Vamos por partes. Cómo funciona la creación de agentes en OpenClaw OpenClaw tiene un sistema",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:25:25": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:25:25",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 25,
+      "endLine": 25,
+      "source": "memory",
+      "snippet": "User: necesitas otro workspace, otro bot, ni otro gateway. Esa gente que ves haciendo eso está complicándose la vida al pedo. Cómo se configura En el archivo de configuración de OpenClaw (~/.openclaw/gateway.yaml) defines agentes así: agents: default: # el que soy yo ahora - agen",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "configuración",
+        "openclaw/gateway.yaml",
+        "necesitas",
+        "otro",
+        "bot",
+        "esa",
+        "gente"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:26:26": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:26:26",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 26,
+      "endLine": 26,
+      "source": "memory",
+      "snippet": "User: instalar nada externo. Con acceso a la config puedo: 1. Leer la configuración actual 2. Agregar nuevos agentes 3. Darles prompts, herramientas y modelos específicos 4. Reiniciar el gateway para que los cambios tomen efecto Si me das permiso, puedo hacerlo ahora mismo. Sobre",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "configuración",
+        "instalar",
+        "nada",
+        "externo",
+        "acceso",
+        "config",
+        "puedo"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:27:27": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:27:27",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 27,
+      "endLine": 27,
+      "source": "memory",
+      "snippet": "User: (refactorings complejos, debugging profundo). Si me instalas CODEX, podría invocarlo para tareas de código más avanzadas que requieran edición múltiple de archivos. Pero honestamente, OpenClaw ya tiene bastante capacidad por sí solo. ¿Qué preferís hacer? 1. Que cree un agen",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "refactorings",
+        "complejos",
+        "debugging",
+        "profundo",
+        "instalas",
+        "codex",
+        "podría",
+        "invocarlo"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:28:28": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:28:28",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 28,
+      "endLine": 28,
+      "source": "memory",
+      "snippet": "Assistant: Dale, Manuel. Cuéntame el detalle de los 2 agentes que quieres crear: **Para cada uno necesito saber:** 1. **Nombre / ID** — cómo van a llamarse (ej: `ecommerce-assistant`, `analytics-bot`) 2. **Propósito** — ¿qué van a hacer? ¿de qué se encargan? 3. **Prompt / persona",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "ecommerce-assistant",
+        "analytics-bot",
+        "dale",
+        "manuel",
+        "cuéntame",
+        "detalle",
+        "agentes",
+        "quieres"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:29:29": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:29:29",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 29,
+      "endLine": 29,
+      "source": "memory",
+      "snippet": "Assistant: Dale, Manuel. Cuéntame el detalle de los 2 agentes que quieres crear: **Para cada uno necesito saber:** 1. **Nombre / ID** — cómo van a llamarse (ej: `ecommerce-assistant`, `analytics-bot`) 2. **Propósito** — ¿qué van a hacer? ¿de qué se encargan? 3. **Prompt / persona",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "ecommerce-assistant",
+        "analytics-bot",
+        "dale",
+        "manuel",
+        "cuéntame",
+        "detalle",
+        "agentes",
+        "quieres"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:30:30": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:30:30",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 30,
+      "endLine": 30,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #513 Wed 2026-05-20 16:05 UTC Manuel Benitez: cuanto tienes de contexto disponible ? #516 Wed 2026-05-20 16:06 UTC Manuel Benitez: Buenas preguntas. Vamos por partes. Cómo funciona la creación de",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:31:31": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:31:31",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 31,
+      "endLine": 31,
+      "source": "memory",
+      "snippet": "User: para que podamos tener esas habilidades, y analiza cuales sklls que están ahi en curated puedan servir para los propositos de ser un agente autosuficiente para trabajar con ecommere, marketing, y sus derivados de trabajar con clientes y proveedores en todos su abanico de po",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "podamos",
+        "tener",
+        "esas",
+        "habilidades",
+        "analiza",
+        "cuales",
+        "sklls",
+        "están"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:32:32": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:32:32",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 32,
+      "endLine": 32,
+      "source": "memory",
+      "snippet": "Assistant: Mano, hay que aclarar algo importante: **esas skills son de OpenAI Codex**, un sistema diferente. OpenClaw tiene su propio formato de skills (SKILL.md) y no son compatibles directamente. Pero no te preocupes — te explico el panorama y lo que SÍ podemos hacer. --- ## Sk",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "openai",
+        "skill.md",
+        "mano",
+        "hay",
+        "aclarar",
+        "algo",
+        "importante",
+        "esas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:33:33": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:33:33",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 33,
+      "endLine": 33,
+      "source": "memory",
+      "snippet": "Assistant: puede generar imágenes si conectamos un proveedor (DALL-E, Stable Diffusion, etc.) - **Instalador** → OpenClaw usa su propio sistema de skills --- ## Skills curated que servirían para ecommerce/marketing/clientes De la lista de curated, las que más aplican para un agen",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "dall-e",
+        "ecommerce/marketing/clientes",
+        "puede",
+        "generar",
+        "imágenes",
+        "conectamos",
+        "proveedor",
+        "dall"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:34:34": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:34:34",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 34,
+      "endLine": 34,
+      "source": "memory",
+      "snippet": "Assistant: web | | **linear** | Gestión de tareas y proyectos | | **security-*** | Seguridad en datos de clientes | | **playwright-interactive** | Automatización web (scraping, testing de tiendas) | | **chatgpt-apps** | Integración con apps de OpenAI | | **cli-creator** | Crear h",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gpt",
+        "openai",
+        "playwright-interactive",
+        "chatgpt-apps",
+        "cli-creator",
+        "web",
+        "linear",
+        "gestión"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:35:35": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:35:35",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 35,
+      "endLine": 35,
+      "source": "memory",
+      "snippet": "Assistant: `coding-agent` que ya está enabled, y otras que queramos activar) Decime cuál de estas te interesa más, así empezamos. Y cuando me digas los detalles de los 2 agentes (horarios, propósito, tareas diarias), lo configuro todo en un solo movimiento 👊",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "coding-agent",
+        "coding",
+        "está",
+        "enabled",
+        "otras",
+        "queramos",
+        "activar",
+        "decime"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:36:36": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:36:36",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 36,
+      "endLine": 36,
+      "source": "memory",
+      "snippet": "Assistant: Mano, hay que aclarar algo importante: **esas skills son de OpenAI Codex**, un sistema diferente. OpenClaw tiene su propio formato de skills (SKILL.md) y no son compatibles directamente. Pero no te preocupes — te explico el panorama y lo que SÍ podemos hacer. --- ## Sk",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "openai",
+        "skill.md",
+        "mano",
+        "hay",
+        "aclarar",
+        "algo",
+        "importante",
+        "esas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:37:37": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:37:37",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 37,
+      "endLine": 37,
+      "source": "memory",
+      "snippet": "Assistant: puede generar imágenes si conectamos un proveedor (DALL-E, Stable Diffusion, etc.) - **Instalador** → OpenClaw usa su propio sistema de skills --- ## Skills curated que servirían para ecommerce/marketing/clientes De la lista de curated, las que más aplican para un agen",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "dall-e",
+        "ecommerce/marketing/clientes",
+        "puede",
+        "generar",
+        "imágenes",
+        "conectamos",
+        "proveedor",
+        "dall"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:38:38": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:38:38",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 38,
+      "endLine": 38,
+      "source": "memory",
+      "snippet": "Assistant: web | | **linear** | Gestión de tareas y proyectos | | **security-*** | Seguridad en datos de clientes | | **playwright-interactive** | Automatización web (scraping, testing de tiendas) | | **chatgpt-apps** | Integración con apps de OpenAI | | **cli-creator** | Crear h",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gpt",
+        "openai",
+        "playwright-interactive",
+        "chatgpt-apps",
+        "cli-creator",
+        "web",
+        "linear",
+        "gestión"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:39:39": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:39:39",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 39,
+      "endLine": 39,
+      "source": "memory",
+      "snippet": "Assistant: `coding-agent` que ya está enabled, y otras que queramos activar) Decime cuál de estas te interesa más, así empezamos. Y cuando me digas los detalles de los 2 agentes (horarios, propósito, tareas diarias), lo configuro todo en un solo movimiento 👊",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "coding-agent",
+        "coding",
+        "está",
+        "enabled",
+        "otras",
+        "queramos",
+        "activar",
+        "decime"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:40:40": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:40:40",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 40,
+      "endLine": 40,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #513 Wed 2026-05-20 16:05 UTC Manuel Benitez: cuanto tienes de contexto disponible ? #516 Wed 2026-05-20 16:06 UTC Manuel Benitez: Buenas preguntas. Vamos por partes. Cómo funciona la creación de",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:41:41": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:41:41",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 41,
+      "endLine": 41,
+      "source": "memory",
+      "snippet": "User: instala esas skills, las que son del systema, para que podamos tener esas habilidades, y analiza cuales sklls que están ahi en curated puedan servir para los propositos de ser un agente autosuficiente para trabajar con ecommere, marketing, y sus derivados de trabajar con cl",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "instala",
+        "esas",
+        "skills",
+        "systema",
+        "podamos",
+        "tener",
+        "habilidades",
+        "analiza"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:42:42": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:42:42",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 42,
+      "endLine": 42,
+      "source": "memory",
+      "snippet": "Assistant: Buenardo, encontré todo. Acá te va: --- ## 📍 ¿Dónde está? `/home/openclaw/.openclaw/workspace/scripts/update-openclaw.sh` Fue creado en una sesión anterior específicamente para manejar las actualizaciones y reinicios del gateway sin que pierdas el hilo. --- ## ⚙️ ¿Cóm",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "home/openclaw",
+        "buenardo",
+        "encontré",
+        "todo",
+        "acá",
+        "dónde",
+        "está"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:43:43": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:43:43",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 43,
+      "endLine": 43,
+      "source": "memory",
+      "snippet": "Assistant: estado del gateway y Telegram. --- ## 🛡️ ¿Es resiliente y future-proof? Tiene varias protecciones: - **Lock file** — evita que corran 2 actualizaciones al mismo tiempo, y limpia locks huérfanos - **Graceful stop** — para el servicio primero con `stop`, y solo fuerza c",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "future-proof",
+        "estado",
+        "telegram",
+        "resiliente",
+        "future",
+        "proof",
+        "tiene"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:44:44": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:44:44",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 44,
+      "endLine": 44,
+      "source": "memory",
+      "snippet": "Assistant: automático si falla el inicio - ❌ Notificación push a Telegram cuando termina (aunque el restart-sentinel de OpenClaw ya hace algo similar) --- **¿Quieres que lo mejoremos?** Podría agregarle: 1. Backup automático de `openclaw.json` antes de aplicar cambios 2. Rollback",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "backup",
+        "restart-sentinel",
+        "openclaw.json",
+        "automático",
+        "falla",
+        "inicio",
+        "notificación",
+        "push"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:45:45": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:45:45",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 45,
+      "endLine": 45,
+      "source": "memory",
+      "snippet": "Assistant: Buenardo, encontré todo. Acá te va: --- ## 📍 ¿Dónde está? `/home/openclaw/.openclaw/workspace/scripts/update-openclaw.sh` Fue creado en una sesión anterior específicamente para manejar las actualizaciones y reinicios del gateway sin que pierdas el hilo. --- ## ⚙️ ¿Cóm",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "home/openclaw",
+        "buenardo",
+        "encontré",
+        "todo",
+        "acá",
+        "dónde",
+        "está"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:46:46": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:46:46",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 46,
+      "endLine": 46,
+      "source": "memory",
+      "snippet": "Assistant: estado del gateway y Telegram. --- ## 🛡️ ¿Es resiliente y future-proof? Tiene varias protecciones: - **Lock file** — evita que corran 2 actualizaciones al mismo tiempo, y limpia locks huérfanos - **Graceful stop** — para el servicio primero con `stop`, y solo fuerza c",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "future-proof",
+        "estado",
+        "telegram",
+        "resiliente",
+        "future",
+        "proof",
+        "tiene"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:47:47": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:47:47",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 47,
+      "endLine": 47,
+      "source": "memory",
+      "snippet": "Assistant: automático si falla el inicio - ❌ Notificación push a Telegram cuando termina (aunque el restart-sentinel de OpenClaw ya hace algo similar) --- **¿Quieres que lo mejoremos?** Podría agregarle: 1. Backup automático de `openclaw.json` antes de aplicar cambios 2. Rollback",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "backup",
+        "restart-sentinel",
+        "openclaw.json",
+        "automático",
+        "falla",
+        "inicio",
+        "notificación",
+        "push"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:48:48": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:48:48",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 48,
+      "endLine": 48,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw [media attached: media://inbound/7a",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "inbound/7a",
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:49:49": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:49:49",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 49,
+      "endLine": 49,
+      "source": "memory",
+      "snippet": "Assistant: Let me check the context and read the relevant docs about the OpenClaw dashboard.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "let",
+        "check",
+        "context",
+        "read",
+        "relevant",
+        "docs",
+        "openclaw",
+        "dashboard"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:50:50": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:50:50",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 50,
+      "endLine": 50,
+      "source": "memory",
+      "snippet": "Assistant: Let me check the OpenClaw docs for dashboard/admin access info.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "dashboard/admin",
+        "let",
+        "check",
+        "openclaw",
+        "docs",
+        "dashboard",
+        "admin",
+        "access"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:51:51": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:51:51",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 51,
+      "endLine": 51,
+      "source": "memory",
+      "snippet": "Assistant: Let me check what the actual openclaw port is and how to access the dashboard.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "let",
+        "check",
+        "what",
+        "actual",
+        "openclaw",
+        "how",
+        "access",
+        "dashboard"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:52:52": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:52:52",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 52,
+      "endLine": 52,
+      "source": "memory",
+      "snippet": "Assistant: Ahí está — tu OpenClaw está corriendo en **http://127.0.0.1:13989/**. Pero como estás en otro dispositivo, acceder a `127.0.0.1` no va a funcionar porque eso apunta a tu propia máquina, no al servidor. Necesito saber cómo está instalado OpenClaw para darte la instrucci",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "127.0.0.1",
+        "ahí",
+        "está",
+        "openclaw",
+        "corriendo",
+        "http",
+        "pero",
+        "estás"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:53:53": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:53:53",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 53,
+      "endLine": 53,
+      "source": "memory",
+      "snippet": "Assistant: navegador. 2. **Si necesitás acceso remoto** — Podemos habilitar Tailscale o configurar un túnel. 3. **Si no podés acceder por la red** — Decime qué querés cambiar y lo hago yo directamente desde acá.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "navegador",
+        "necesitás",
+        "acceso",
+        "remoto",
+        "podemos",
+        "habilitar",
+        "tailscale",
+        "configurar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:54:54": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:54:54",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 54,
+      "endLine": 54,
+      "source": "memory",
+      "snippet": "Assistant: Ahí está — tu OpenClaw está corriendo en **http://127.0.0.1:13989/**. Pero como estás en otro dispositivo, acceder a `127.0.0.1` no va a funcionar porque eso apunta a tu propia máquina, no al servidor. Necesito saber cómo está instalado OpenClaw para darte la instrucci",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "127.0.0.1",
+        "ahí",
+        "está",
+        "openclaw",
+        "corriendo",
+        "http",
+        "pero",
+        "estás"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:55:55": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:55:55",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 55,
+      "endLine": 55,
+      "source": "memory",
+      "snippet": "Assistant: navegador. 2. **Si necesitás acceso remoto** — Podemos habilitar Tailscale o configurar un túnel. 3. **Si no podés acceder por la red** — Decime qué querés cambiar y lo hago yo directamente desde acá.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "navegador",
+        "necesitás",
+        "acceso",
+        "remoto",
+        "podemos",
+        "habilitar",
+        "tailscale",
+        "configurar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:56:56": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:56:56",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 56,
+      "endLine": 56,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:57:57": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:57:57",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 57,
+      "endLine": 57,
+      "source": "memory",
+      "snippet": "User: Benitez: verifica que ya tengas ese cambio o hay que reiniciar el gateway o servicios ? Revisa toda la instancia o workspace porque estamos siempre iniciando una sesion nueva con bajo contexto en lugar de iniciar en la sesion main que veo que dice 1M de contexto",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "benitez",
+        "verifica",
+        "tengas",
+        "ese",
+        "cambio",
+        "hay",
+        "reiniciar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:58:58": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:58:58",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 58,
+      "endLine": 58,
+      "source": "memory",
+      "snippet": "Assistant: ⚠️ Context limit exceeded. I've reset our conversation to start fresh - please try again. To prevent this, increase your compaction buffer by setting `agents.defaults.compaction.reserveTokensFloor` to 20000 or higher in your config.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "context",
+        "limit",
+        "exceeded",
+        "i've",
+        "reset",
+        "conversation",
+        "start",
+        "fresh"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:59:59": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:59:59",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 59,
+      "endLine": 59,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:60:60": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:60:60",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 60,
+      "endLine": 60,
+      "source": "memory",
+      "snippet": "User: Benitez: verifica que ya tengas ese cambio o hay que reiniciar el gateway o servicios ? #486 Wed 2026-05-20 08:22 UTC Manuel Benitez: Revisa toda la instancia o workspace porque estamos siempre iniciando una sesion nueva con bajo contexto en lugar de iniciar en la sesion ma",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "benitez",
+        "verifica",
+        "tengas",
+        "ese",
+        "cambio",
+        "hay",
+        "reiniciar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:61:61": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:61:61",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 61,
+      "endLine": 61,
+      "source": "memory",
+      "snippet": "Assistant: Buenos días! Arrancando sin novedades por acá. Vamos con las 3 tendencias principales en tecnología aplicada a ecommerce hoy: **1. Agentes de IA autónomos (AI Agents)** No es solo un chatbot — hablamos de agentes que investigan productos, comparan precios, negocian des",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "buenos",
+        "días",
+        "arrancando",
+        "novedades",
+        "acá",
+        "vamos",
+        "tendencias",
+        "principales"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:62:62": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:62:62",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 62,
+      "endLine": 62,
+      "source": "memory",
+      "snippet": "Assistant: \"personas que compraron X también compraron Y\" — ahora es descripciones de producto generadas dinámicamente para cada usuario, bundles curados por IA según el contexto de navegación, y búsqueda semántica donde buscar \"zapatos cómodos para caminar mucho\" te da resultado",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "personas",
+        "compraron",
+        "también",
+        "ahora",
+        "descripciones",
+        "producto",
+        "generadas",
+        "dinámicamente"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:63:63": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:63:63",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 63,
+      "endLine": 63,
+      "source": "memory",
+      "snippet": "Assistant: son 4): Automatización de logística con IA predictiva** Gestión de inventario predictiva, rutas de entrega optimizadas con ML, y warehouses cada vez más autónomos. El ecommerce gana cuando el producto llega rápido — y la tecnología está cerrando esa brecha. ¿Querés que",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "automatización",
+        "logística",
+        "predictiva",
+        "gestión",
+        "inventario",
+        "rutas",
+        "entrega",
+        "optimizadas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:64:64": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:64:64",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 64,
+      "endLine": 64,
+      "source": "memory",
+      "snippet": "Assistant: Buenos días! Arrancando sin novedades por acá. Vamos con las 3 tendencias principales en tecnología aplicada a ecommerce hoy: **1. Agentes de IA autónomos (AI Agents)** No es solo un chatbot — hablamos de agentes que investigan productos, comparan precios, negocian des",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "buenos",
+        "días",
+        "arrancando",
+        "novedades",
+        "acá",
+        "vamos",
+        "tendencias",
+        "principales"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:65:65": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:65:65",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 65,
+      "endLine": 65,
+      "source": "memory",
+      "snippet": "Assistant: \"personas que compraron X también compraron Y\" — ahora es descripciones de producto generadas dinámicamente para cada usuario, bundles curados por IA según el contexto de navegación, y búsqueda semántica donde buscar \"zapatos cómodos para caminar mucho\" te da resultado",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "personas",
+        "compraron",
+        "también",
+        "ahora",
+        "descripciones",
+        "producto",
+        "generadas",
+        "dinámicamente"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:66:66": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:66:66",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 66,
+      "endLine": 66,
+      "source": "memory",
+      "snippet": "Assistant: son 4): Automatización de logística con IA predictiva** Gestión de inventario predictiva, rutas de entrega optimizadas con ML, y warehouses cada vez más autónomos. El ecommerce gana cuando el producto llega rápido — y la tecnología está cerrando esa brecha. ¿Querés que",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "automatización",
+        "logística",
+        "predictiva",
+        "gestión",
+        "inventario",
+        "rutas",
+        "entrega",
+        "optimizadas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:67:67": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:67:67",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 67,
+      "endLine": 67,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:68:68": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:68:68",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 68,
+      "endLine": 68,
+      "source": "memory",
+      "snippet": "User: Benitez: verifica que ya tengas ese cambio o hay que reiniciar el gateway o servicios ? #486 Wed 2026-05-20 08:22 UTC Manuel Benitez: Revisa toda la instancia o workspace porque estamos siempre iniciando una sesion nueva con bajo contexto en lugar de iniciar en la sesion ma",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "benitez",
+        "verifica",
+        "tengas",
+        "ese",
+        "cambio",
+        "hay",
+        "reiniciar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:69:69": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:69:69",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 69,
+      "endLine": 69,
+      "source": "memory",
+      "snippet": "User: avanzadas ?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "avanzadas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:70:70": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:70:70",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 70,
+      "endLine": 70,
+      "source": "memory",
+      "snippet": "Assistant: Buenas preguntas. Vamos por partes. ## Cómo funciona la creación de agentes en OpenClaw OpenClaw tiene un sistema de **múltiples agentes** que no requiere nuevos bots de Telegram ni workspaces separados. Acá te explico: ### El modelo correcto OpenClaw fue diseñado para",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "buenas",
+        "preguntas",
+        "vamos",
+        "partes",
+        "cómo",
+        "funciona",
+        "creación",
+        "agentes"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:71:71": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:71:71",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 71,
+      "endLine": 71,
+      "source": "memory",
+      "snippet": "Assistant: configura En el archivo de configuración de OpenClaw (`~/.openclaw/gateway.yaml`) defines agentes así: ```yaml agents: default: # el que soy yo ahora - agente principal model: deepseek/deepseek-chat ... ecommerce-assistant: # un agente especializado en ecommerce prompt",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "configuración",
+        "openclaw/gateway.yaml",
+        "deepseek/deepseek-chat",
+        "ecommerce-assistant",
+        "configura",
+        "archivo",
+        "openclaw"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:72:72": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:72:72",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 72,
+      "endLine": 72,
+      "source": "memory",
+      "snippet": "Assistant: Darles prompts, herramientas y modelos específicos 4. Reiniciar el gateway para que los cambios tomen efecto Si me das permiso, puedo hacerlo ahora mismo. ### Sobre Gemini CLI y CODEX **Podría usarlos**, pero hay que preguntarse si *vale la pena*: - **Gemini CLI**: úti",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "darles",
+        "prompts",
+        "herramientas",
+        "modelos",
+        "específicos",
+        "reiniciar",
+        "cambios"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:73:73": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:73:73",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 73,
+      "endLine": 73,
+      "source": "memory",
+      "snippet": "Assistant: más avanzadas que requieran edición múltiple de archivos. Pero honestamente, **OpenClaw ya tiene bastante capacidad** por sí solo. ### ¿Qué preferís hacer? 1. **Que cree un agente de ecommerce/marketing** ahora mismo — lo configuro y lo probamos 2. **Que te instale COD",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "ecommerce/marketing",
+        "más",
+        "avanzadas",
+        "requieran",
+        "edición",
+        "múltiple",
+        "archivos",
+        "pero"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:74:74": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:74:74",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 74,
+      "endLine": 74,
+      "source": "memory",
+      "snippet": "Assistant: Buenas preguntas. Vamos por partes. ## Cómo funciona la creación de agentes en OpenClaw OpenClaw tiene un sistema de **múltiples agentes** que no requiere nuevos bots de Telegram ni workspaces separados. Acá te explico: ### El modelo correcto OpenClaw fue diseñado para",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "buenas",
+        "preguntas",
+        "vamos",
+        "partes",
+        "cómo",
+        "funciona",
+        "creación",
+        "agentes"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:75:75": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:75:75",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 75,
+      "endLine": 75,
+      "source": "memory",
+      "snippet": "Assistant: configura En el archivo de configuración de OpenClaw (`~/.openclaw/gateway.yaml`) defines agentes así: ```yaml agents: default: # el que soy yo ahora - agente principal model: deepseek/deepseek-chat ... ecommerce-assistant: # un agente especializado en ecommerce prompt",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "configuración",
+        "openclaw/gateway.yaml",
+        "deepseek/deepseek-chat",
+        "ecommerce-assistant",
+        "configura",
+        "archivo",
+        "openclaw"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:76:76": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:76:76",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 76,
+      "endLine": 76,
+      "source": "memory",
+      "snippet": "Assistant: Darles prompts, herramientas y modelos específicos 4. Reiniciar el gateway para que los cambios tomen efecto Si me das permiso, puedo hacerlo ahora mismo. ### Sobre Gemini CLI y CODEX **Podría usarlos**, pero hay que preguntarse si *vale la pena*: - **Gemini CLI**: úti",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "darles",
+        "prompts",
+        "herramientas",
+        "modelos",
+        "específicos",
+        "reiniciar",
+        "cambios"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:77:77": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:77:77",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 77,
+      "endLine": 77,
+      "source": "memory",
+      "snippet": "Assistant: más avanzadas que requieran edición múltiple de archivos. Pero honestamente, **OpenClaw ya tiene bastante capacidad** por sí solo. ### ¿Qué preferís hacer? 1. **Que cree un agente de ecommerce/marketing** ahora mismo — lo configuro y lo probamos 2. **Que te instale COD",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "ecommerce/marketing",
+        "más",
+        "avanzadas",
+        "requieran",
+        "edición",
+        "múltiple",
+        "archivos",
+        "pero"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:78:78": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:78:78",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 78,
+      "endLine": 78,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:79:79": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:79:79",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 79,
+      "endLine": 79,
+      "source": "memory",
+      "snippet": "User: Benitez: verifica que ya tengas ese cambio o hay que reiniciar el gateway o servicios ? #486 Wed 2026-05-20 08:22 UTC Manuel Benitez: Revisa toda la instancia o workspace porque estamos siempre iniciando una sesion nueva con bajo contexto en lugar de iniciar en la sesion ma",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "benitez",
+        "verifica",
+        "tengas",
+        "ese",
+        "cambio",
+        "hay",
+        "reiniciar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:80:80": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:80:80",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 80,
+      "endLine": 80,
+      "source": "memory",
+      "snippet": "User: o CODEX podrías usarslo para cosas mas avanzadas ? Ok, me importa mas reparar eso del contexto, ya que sino genera muchos problemas, además que revisa la version del deepseek que tenemos configurada, y quita todo lo de deepseek-chat o deepseek-reasoner, porque son modelos q",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "deepseek-chat",
+        "deepseek-reasoner",
+        "codex",
+        "podrías",
+        "usarslo",
+        "cosas",
+        "mas",
+        "avanzadas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:81:81": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:81:81",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 81,
+      "endLine": 81,
+      "source": "memory",
+      "snippet": "Assistant: Dale, vamos con todo. Primero veamos qué tenemos configurado actualmente.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "dale",
+        "vamos",
+        "todo",
+        "primero",
+        "veamos",
+        "qué",
+        "tenemos",
+        "configurado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:82:82": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:82:82",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 82,
+      "endLine": 82,
+      "source": "memory",
+      "snippet": "Assistant: Bien, ya tengo la configuración actual. Ahora voy a investigar los modelos actuales de DeepSeek y la configuración recomendada en su API.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "configuración",
+        "bien",
+        "tengo",
+        "actual",
+        "ahora",
+        "voy",
+        "investigar",
+        "modelos"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:83:83": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:83:83",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 83,
+      "endLine": 83,
+      "source": "memory",
+      "snippet": "Assistant: ⚠️ Context limit exceeded. I've reset our conversation to start fresh - please try again. To prevent this, increase your compaction buffer by setting `agents.defaults.compaction.reserveTokensFloor` to 20000 or higher in your config.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "context",
+        "limit",
+        "exceeded",
+        "i've",
+        "reset",
+        "conversation",
+        "start",
+        "fresh"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:84:84": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:84:84",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 84,
+      "endLine": 84,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:85:85": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:85:85",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 85,
+      "endLine": 85,
+      "source": "memory",
+      "snippet": "User: Benitez: verifica que ya tengas ese cambio o hay que reiniciar el gateway o servicios ? #486 Wed 2026-05-20 08:22 UTC Manuel Benitez: Revisa toda la instancia o workspace porque estamos siempre iniciando una sesion nueva con bajo contexto en lugar de iniciar en la sesion ma",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "benitez",
+        "verifica",
+        "tengas",
+        "ese",
+        "cambio",
+        "hay",
+        "reiniciar"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:86:86": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:86:86",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 86,
+      "endLine": 86,
+      "source": "memory",
+      "snippet": "User: o CODEX podrías usarslo para cosas mas avanzadas ? #500 Wed 2026-05-20 15:59 UTC Manuel Benitez: Ok, me importa mas reparar eso del contexto, ya que sino genera muchos problemas, además que revisa la version del deepseek que tenemos configurada, y quita todo lo de deepseek-",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "codex",
+        "podrías",
+        "usarslo",
+        "cosas",
+        "mas",
+        "avanzadas",
+        "wed",
+        "utc"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:87:87": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:87:87",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 87,
+      "endLine": 87,
+      "source": "memory",
+      "snippet": "Assistant: Let me check what happened. Let me look at the context issue and the DeepSeek model configuration.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "let",
+        "check",
+        "what",
+        "happened",
+        "look",
+        "context",
+        "issue",
+        "deepseek"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:88:88": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:88:88",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 88,
+      "endLine": 88,
+      "source": "memory",
+      "snippet": "Assistant: Let me also check what the current model config looks like and what happened in the previous session messages to understand the full problem.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "let",
+        "check",
+        "what",
+        "current",
+        "model",
+        "config",
+        "looks",
+        "like"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:89:89": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:89:89",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 89,
+      "endLine": 89,
+      "source": "memory",
+      "snippet": "Assistant: Entiendo el problema. Veo varias cosas: 1. **El modelo configurado como default ya es `deepseek/deepseek-v4-flash`** — eso está bien, es el más reciente de los que tienes. 2. **El problema de contexto**: estás viendo que cada sesión empieza con poco contexto porque el",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "deepseek/deepseek-v4-flash",
+        "entiendo",
+        "problema",
+        "veo",
+        "varias",
+        "cosas",
+        "modelo",
+        "configurado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:90:90": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:90:90",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 90,
+      "endLine": 90,
+      "source": "memory",
+      "snippet": "Assistant: Verificar los modelos más recientes que DeepSeek tiene disponibles en su API",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "verificar",
+        "modelos",
+        "más",
+        "recientes",
+        "deepseek",
+        "tiene",
+        "disponibles",
+        "api"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:91:91": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:91:91",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 91,
+      "endLine": 91,
+      "source": "memory",
+      "snippet": "Assistant: Perfecto. La página oficial confirma: - **Los modelos actuales activos de DeepSeek son:** 1. `deepseek-v4-flash` — 1M contexto, modo thinking/no-thinking 2. `deepseek-v4-pro` — 1M contexto, modo thinking/no-thinking - **`deepseek-chat` y `deepseek-reasoner` están obsol",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "deepseek-v4-flash",
+        "thinking/no-thinking",
+        "deepseek-v4-pro",
+        "deepseek-chat",
+        "deepseek-reasoner",
+        "perfecto",
+        "página",
+        "oficial"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:92:92": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:92:92",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 92,
+      "endLine": 92,
+      "source": "memory",
+      "snippet": "Assistant: Now let me fix the config — remove the deprecated models and ensure clean configuration:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "now",
+        "let",
+        "fix",
+        "config",
+        "remove",
+        "deprecated",
+        "models",
+        "ensure"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:93:93": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:93:93",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 93,
+      "endLine": 93,
+      "source": "memory",
+      "snippet": "Assistant: Some paths are protected. Let me check which ones exactly and do this properly:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "paths",
+        "protected",
+        "let",
+        "check",
+        "which",
+        "ones",
+        "exactly",
+        "properly"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:94:94": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:94:94",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 94,
+      "endLine": 94,
+      "source": "memory",
+      "snippet": "Assistant: Ahora necesito reiniciar el gateway para que tome los cambios:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "ahora",
+        "necesito",
+        "reiniciar",
+        "tome",
+        "cambios"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:95:95": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:95:95",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 95,
+      "endLine": 95,
+      "source": "memory",
+      "snippet": "Assistant: Listo, el gateway se está reiniciando en este momento. Esto fue lo que pasó y lo que hice: **El problema:** La sesión estaba cayendo a `deepseek-chat` en lugar de `deepseek-v4-flash`. Ese modelo tiene solo **16K de contexto** (vs 1M de V4 Flash), por eso todo se sentía",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "deepseek-chat",
+        "deepseek-v4-flash",
+        "listo",
+        "está",
+        "reiniciando",
+        "este",
+        "momento"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:96:96": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:96:96",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 96,
+      "endLine": 96,
+      "source": "memory",
+      "snippet": "Assistant: completo de 1M desde ahora mismo. ¿Qué otra cosa viste que falló y quieres que resuelva directamente?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "completo",
+        "desde",
+        "ahora",
+        "mismo",
+        "qué",
+        "otra",
+        "cosa",
+        "viste"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:97:97": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:97:97",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 97,
+      "endLine": 97,
+      "source": "memory",
+      "snippet": "Assistant: Listo, el gateway se está reiniciando en este momento. Esto fue lo que pasó y lo que hice: **El problema:** La sesión estaba cayendo a `deepseek-chat` en lugar de `deepseek-v4-flash`. Ese modelo tiene solo **16K de contexto** (vs 1M de V4 Flash), por eso todo se sentía",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "deepseek-chat",
+        "deepseek-v4-flash",
+        "listo",
+        "está",
+        "reiniciando",
+        "este",
+        "momento"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:98:98": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:98:98",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 98,
+      "endLine": 98,
+      "source": "memory",
+      "snippet": "Assistant: completo de 1M desde ahora mismo. ¿Qué otra cosa viste que falló y quieres que resuelva directamente?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "completo",
+        "desde",
+        "ahora",
+        "mismo",
+        "qué",
+        "otra",
+        "cosa",
+        "viste"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:99:99": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:99:99",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 99,
+      "endLine": 99,
+      "source": "memory",
+      "snippet": "User: The gateway restart completed successfully. Tell the user OpenClaw restarted successfully and continue any pending work.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "restart",
+        "completed",
+        "successfully",
+        "tell",
+        "openclaw",
+        "restarted",
+        "continue"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:100:100": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:100:100",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 100,
+      "endLine": 100,
+      "source": "memory",
+      "snippet": "Assistant: ✅ **Reinicio exitoso.** OpenClaw está funcionando con: - **Modelo activo:** `deepseek/deepseek-v4-flash` ← 1M de contexto - **deepseek-chat y deepseek-reasoner eliminados** — ya no aparecen en la configuración - **Fallback:** `deepseek/deepseek-v4-pro` si V4 Flash fall",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "configuración",
+        "deepseek/deepseek-v4-flash",
+        "deepseek-chat",
+        "deepseek-reasoner",
+        "deepseek/deepseek-v4-pro",
+        "reinicio",
+        "exitoso",
+        "openclaw"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:101:101": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:101:101",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 101,
+      "endLine": 101,
+      "source": "memory",
+      "snippet": "Assistant: ⚠️ 🔌 Gateway: `models.providers.deepseek.models` failed",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "models.providers.deepseek.models",
+        "failed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:102:102": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:102:102",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 102,
+      "endLine": 102,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #462 Wed 2026-05-20 06:46 UTC Manuel Benitez: Hi Hola, estas vivo ?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:103:103": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:103:103",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 103,
+      "endLine": 103,
+      "source": "memory",
+      "snippet": "Assistant: ¡Hola Manuel! Sí, estoy vivo y coleando 😄 Perdona la respuesta tardía — vi tu \"Hi\" pero me tomé un momento para procesarlo bien. ¿En qué puedo ayudarte hoy?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "hola",
+        "manuel",
+        "estoy",
+        "vivo",
+        "coleando",
+        "perdona",
+        "respuesta",
+        "tardía"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:104:104": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:104:104",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 104,
+      "endLine": 104,
+      "source": "memory",
+      "snippet": "Assistant: ¡Hola Manuel! Sí, estoy vivo y coleando 😄 Perdona la respuesta tardía — vi tu \"Hi\" pero me tomé un momento para procesarlo bien. ¿En qué puedo ayudarte hoy?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "hola",
+        "manuel",
+        "estoy",
+        "vivo",
+        "coleando",
+        "perdona",
+        "respuesta",
+        "tardía"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:105:105": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:105:105",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 105,
+      "endLine": 105,
+      "source": "memory",
+      "snippet": "User: Crea un script local que permita realizar actualizaciones automáticas de OpenCloud y que pueda manejar correctamente los reinicios del gateway, para así evitar problemas de pérdida de conexión con Telegram.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "crea",
+        "script",
+        "local",
+        "permita",
+        "realizar",
+        "actualizaciones",
+        "automáticas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:106:106": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:106:106",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 106,
+      "endLine": 106,
+      "source": "memory",
+      "snippet": "Assistant: Bueno, voy a crear un script robusto para manejar las actualizaciones de OpenClaw (asumo que te refieres a OpenClaw, no OpenCloud) con manejo inteligente de reinicios del gateway para evitar perder la conexión con Telegram. Déjame primero revisar la documentación relev",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "gateway",
+        "bueno",
+        "voy",
+        "crear",
+        "script",
+        "robusto",
+        "manejar",
+        "actualizaciones"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:107:107": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:107:107",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 107,
+      "endLine": 107,
+      "source": "memory",
+      "snippet": "Assistant: Ahora ya tengo todo el contexto. Veamos cómo está instalado exactamente:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "ahora",
+        "tengo",
+        "todo",
+        "contexto",
+        "veamos",
+        "cómo",
+        "está",
+        "instalado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:108:108": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:108:108",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 108,
+      "endLine": 108,
+      "source": "memory",
+      "snippet": "Assistant: Perfecto. Ya tengo toda la información. Es un service systemd de usuario con `Restart=always`. Ahora creo el script.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "perfecto",
+        "tengo",
+        "toda",
+        "información",
+        "service",
+        "systemd",
+        "usuario",
+        "restart"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:109:109": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:109:109",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 109,
+      "endLine": 109,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:110:110": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:110:110",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 110,
+      "endLine": 110,
+      "source": "memory",
+      "snippet": "Assistant: Claro, dime qué necesitas instalar y te ayudo. Sobre el dashboard de OpenClaw — la interfaz web (dashboard) corre en el puerto configurado, normalmente el **3000** o el que hayas definido en `config.yaml`. Podés acceder desde el navegador en la misma máquina con: ``` h",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "config.yaml",
+        "claro",
+        "dime",
+        "qué",
+        "necesitas",
+        "instalar",
+        "ayudo",
+        "sobre"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:111:111": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:111:111",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 111,
+      "endLine": 111,
+      "source": "memory",
+      "snippet": "Assistant: Claro, dime qué necesitas instalar y te ayudo. Sobre el dashboard de OpenClaw — la interfaz web (dashboard) corre en el puerto configurado, normalmente el **3000** o el que hayas definido en `config.yaml`. Podés acceder desde el navegador en la misma máquina con: ``` h",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "config.yaml",
+        "claro",
+        "dime",
+        "qué",
+        "necesitas",
+        "instalar",
+        "ayudo",
+        "sobre"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:112:112": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:112:112",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 112,
+      "endLine": 112,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:113:113": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:113:113",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 113,
+      "endLine": 113,
+      "source": "memory",
+      "snippet": "Assistant: Entendido. Dame un momento para investigar cómo configurarme como un agente avanzado de marketing y ecommerce, y lo implemento.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "entendido",
+        "dame",
+        "momento",
+        "investigar",
+        "cómo",
+        "configurarme",
+        "agente",
+        "avanzado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:114:114": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:114:114",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 114,
+      "endLine": 114,
+      "source": "memory",
+      "snippet": "Assistant: Muy bien, vamos a profundizar. Voy a leer la documentación oficial y algunos recursos clave para configurarme como agente avanzado de marketing y ecommerce.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "muy",
+        "bien",
+        "vamos",
+        "profundizar",
+        "voy",
+        "leer",
+        "documentación",
+        "oficial"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:115:115": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:115:115",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 115,
+      "endLine": 115,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo cambiar algunos parametros, necesito ingresar al dashboard de openclaw #476 Wed 2026-05-20 08:01 UTC Manue",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:116:116": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:116:116",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 116,
+      "endLine": 116,
+      "source": "memory",
+      "snippet": "Assistant: ⚠️ Context limit exceeded. I've reset our conversation to start fresh - please try again. To prevent this, increase your compaction buffer by setting `agents.defaults.compaction.reserveTokensFloor` to 20000 or higher in your config.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "context",
+        "limit",
+        "exceeded",
+        "i've",
+        "reset",
+        "conversation",
+        "start",
+        "fresh"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:117:117": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:117:117",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 117,
+      "endLine": 117,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #513 Wed 2026-05-20 16:05 UTC Manuel Benitez: cuanto tienes de contexto disponible ? #516 Wed 2026-05-20 16:06 UTC Manuel Benitez: Buenas preguntas. Vamos por partes. Cómo funciona la creación de",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:118:118": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:118:118",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 118,
+      "endLine": 118,
+      "source": "memory",
+      "snippet": "User: instala esas skills, las que son del systema, para que podamos tener esas habilidades, y analiza cuales sklls que están ahi en curated puedan servir para los propositos de ser un agente autosuficiente para trabajar con ecommere, marketing, y sus derivados de trabajar con cl",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "instala",
+        "esas",
+        "skills",
+        "systema",
+        "podamos",
+        "tener",
+        "habilidades",
+        "analiza"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:119:119": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:119:119",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 119,
+      "endLine": 119,
+      "source": "memory",
+      "snippet": "User: tener estabilidad en ese sentido, ya que te voy a pedir bastantes cosas que necesitarán bastante configuracion. Adicional, me gustaría tener una manera de generar un plan de acción cuando te lo pida, previo a empezar a crear scripts o codigo y ejecutar APIs, es decir con el",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "tener",
+        "estabilidad",
+        "ese",
+        "sentido",
+        "voy",
+        "pedir",
+        "bastantes",
+        "cosas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:120:120": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:120:120",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 120,
+      "endLine": 120,
+      "source": "memory",
+      "snippet": "Assistant: Listo. Te resumo todo lo que quedó armado: --- ## ✅ 1. Script de reinicio mejorado 📍 **`scripts/restart-gateway.sh`** Nuevas capacidades vs el anterior: | Antes | Ahora | |---|---| | Solo sabía actualizar OpenClaw | **Reinicio específico** del gateway | | Sin backup d",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "backup",
+        "gateway",
+        "scripts/restart-gateway.sh",
+        "listo",
+        "resumo",
+        "todo",
+        "quedó",
+        "armado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:121:121": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:121:121",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 121,
+      "endLine": 121,
+      "source": "memory",
+      "snippet": "Assistant: viejos | **Uso:** ```bash ./scripts/restart-gateway.sh --reason \"cambios en agentes\" ./scripts/restart-gateway.sh --status ./scripts/restart-gateway.sh --rollback # restaura backup más reciente ./scripts/restart-gateway.sh --dry-run # ensayo ``` --- ## ✅ 2. Sistema de",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "backup",
+        "gateway",
+        "scripts/restart-gateway.sh",
+        "dry-run",
+        "viejos",
+        "uso",
+        "bash",
+        "scripts"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:122:122": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:122:122",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 122,
+      "endLine": 122,
+      "source": "memory",
+      "snippet": "Assistant: el plan primero: 1. **Propósito** de cada agente 2. **Horarios y tareas** diarias 3. **Nombre/ID** para cada uno Así armamos todo de una con el plan aprobado y el reinicio controlado 👊",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "nombre/id",
+        "plan",
+        "primero",
+        "propósito",
+        "cada",
+        "agente",
+        "horarios",
+        "tareas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:123:123": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:123:123",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 123,
+      "endLine": 123,
+      "source": "memory",
+      "snippet": "Assistant: Listo. Te resumo todo lo que quedó armado: --- ## ✅ 1. Script de reinicio mejorado 📍 **`scripts/restart-gateway.sh`** Nuevas capacidades vs el anterior: | Antes | Ahora | |---|---| | Solo sabía actualizar OpenClaw | **Reinicio específico** del gateway | | Sin backup d",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "backup",
+        "gateway",
+        "scripts/restart-gateway.sh",
+        "listo",
+        "resumo",
+        "todo",
+        "quedó",
+        "armado"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:124:124": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:124:124",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 124,
+      "endLine": 124,
+      "source": "memory",
+      "snippet": "Assistant: viejos | **Uso:** ```bash ./scripts/restart-gateway.sh --reason \"cambios en agentes\" ./scripts/restart-gateway.sh --status ./scripts/restart-gateway.sh --rollback # restaura backup más reciente ./scripts/restart-gateway.sh --dry-run # ensayo ``` --- ## ✅ 2. Sistema de",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "backup",
+        "gateway",
+        "scripts/restart-gateway.sh",
+        "dry-run",
+        "viejos",
+        "uso",
+        "bash",
+        "scripts"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:125:125": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:125:125",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 125,
+      "endLine": 125,
+      "source": "memory",
+      "snippet": "Assistant: el plan primero: 1. **Propósito** de cada agente 2. **Horarios y tareas** diarias 3. **Nombre/ID** para cada uno Así armamos todo de una con el plan aprobado y el reinicio controlado 👊",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "nombre/id",
+        "plan",
+        "primero",
+        "propósito",
+        "cada",
+        "agente",
+        "horarios",
+        "tareas"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:126:126": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:126:126",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 126,
+      "endLine": 126,
+      "source": "memory",
+      "snippet": "Assistant: Perfecto, ya encontré la información oficial. Ahora voy a consultar la API de DeepSeek para verificar los modelos disponibles desde su endpoint.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "perfecto",
+        "encontré",
+        "información",
+        "oficial",
+        "ahora",
+        "voy",
+        "consultar",
+        "api"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:127:127": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:127:127",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 127,
+      "endLine": 127,
+      "source": "memory",
+      "snippet": "Assistant: La API no me deja consultar directamente por auth, pero los docs oficiales son claros. Ahora también necesito revisar el tema del contexto bajo. Veamos más a fondo la config de DeepSeek y la sesión main.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "api",
+        "deja",
+        "consultar",
+        "directamente",
+        "auth",
+        "pero",
+        "docs",
+        "oficiales"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:128:128": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:128:128",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 128,
+      "endLine": 128,
+      "source": "memory",
+      "snippet": "Assistant: Perfecto. Ahora también revisemos el tema de la sesión main y su contexto:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "perfecto",
+        "ahora",
+        "también",
+        "revisemos",
+        "tema",
+        "sesión",
+        "contexto"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:129:129": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:129:129",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 129,
+      "endLine": 129,
+      "source": "memory",
+      "snippet": "Assistant: Ya tengo todo claro. Ahora armemos el cambio. Resumen del diagnóstico: **Modelos deprecated:** - `deepseek-chat` → se depreca el 24/07/2026 (equivale a deepseek-v4-flash en modo non-thinking) - `deepseek-reasoner` → se depreca el 24/07/2026 (equivale a deepseek-v4-flas",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "deepseek-chat",
+        "24/07/2026",
+        "deepseek-v4-flash",
+        "non-thinking",
+        "deepseek-reasoner",
+        "deepseek-v4-flas",
+        "tengo",
+        "todo"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:130:130": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:130:130",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 130,
+      "endLine": 130,
+      "source": "memory",
+      "snippet": "Assistant: `safeguard` con `reserveTokensFloor: 50000`, lo que significa que cuando la sesión se acerca al límite del contexto, hace un resumen y arranca de nuevo. Pero DeepSeek v4-flash tiene 1M de contexto, así que no debería comprimir tan seguido. El problema real puede ser qu",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "v4-flash",
+        "safeguard",
+        "reservetokensfloor",
+        "significa",
+        "cuando",
+        "sesión",
+        "acerca",
+        "límite"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-20.txt:131:131": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-20.txt:131:131",
+      "path": "memory/.dreams/session-corpus/2026-05-20.txt",
+      "startLine": 131,
+      "endLine": 131,
+      "source": "memory",
+      "snippet": "Assistant: Los cambios están listos. Ahora aplico la configuración:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-21T03:00:19.293Z",
+      "lastRecalledAt": "2026-05-21T03:00:19.293Z",
+      "queryHashes": [
+        "f8f9fcbffd97"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "configuración",
+        "cambios",
+        "están",
+        "listos",
+        "ahora",
+        "aplico"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:1:1": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:1:1",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 1,
+      "endLine": 1,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #513 Wed 2026-05-20 16:05 UTC Manuel Benitez: cuanto tienes de contexto disponible ? #516 Wed 2026-05-20 16:06 UTC Manuel Benitez: Buenas preguntas. Vamos por partes. Cómo funciona la creación de",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "wed"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:2:2": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:2:2",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 2,
+      "endLine": 2,
+      "source": "memory",
+      "snippet": "User: instala esas skills, las que son del systema, para que podamos tener esas habilidades, y analiza cuales sklls que están ahi en curated puedan servir para los propositos de ser un agente autosuficiente para trabajar con ecommere, marketing, y sus derivados de trabajar con cl",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "instala",
+        "esas",
+        "skills",
+        "systema",
+        "podamos",
+        "tener",
+        "habilidades",
+        "analiza"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:3:3": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:3:3",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 3,
+      "endLine": 3,
+      "source": "memory",
+      "snippet": "User: UTC Manuel Benitez: mejóralo para que podamos tener estabilidad en ese sentido, ya que te voy a pedir bastantes cosas que necesitarán bastante configuracion. Adicional, me gustaría tener una manera de generar un plan de acción cuando te lo pida, previo a empezar a crear scr",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "utc",
+        "manuel",
+        "benitez",
+        "mejóralo",
+        "podamos",
+        "tener",
+        "estabilidad",
+        "ese"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:4:4": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:4:4",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 4,
+      "endLine": 4,
+      "source": "memory",
+      "snippet": "Assistant: Buenas, Manuel. Vamos por partes con todo lo que pediste: --- **1️⃣ PLAN.md — Sistema de planificación previa ✅** Ya existe desde antes. Cada vez que pidas algo complejo o me digas \"haz un plan primero\", voy a responder con una estructura como: ``` 📋 PLAN: [nombre] 🎯",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "plan.md",
+        "buenas",
+        "manuel",
+        "vamos",
+        "partes",
+        "todo",
+        "pediste",
+        "sistema"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:5:5": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:5:5",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 5,
+      "endLine": 5,
+      "source": "memory",
+      "snippet": "Assistant: (sin DST). Tu host está en UTC. 6am El Salvador = **12:00 UTC**. Voy a crear el cron job directamente en OpenClaw. El enfoque será: el agente ejecuta el script, notifica antes del reinicio, y el delivery announce reporta el resultado post-ejecución:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "post-ejecución",
+        "dst",
+        "host",
+        "está",
+        "utc",
+        "6am",
+        "salvador",
+        "voy"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:6:6": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:6:6",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 6,
+      "endLine": 6,
+      "source": "memory",
+      "snippet": "Assistant: Cron job creado ✅. La próxima ejecución será mañana 22 de mayo a las 12:00 UTC = **6:00 am El Salvador**. --- **Resumen de todo:** | Pendiente | Estado | |---|---| | **📋 PLAN.md** (sistema de planificación tipo Codex/Claude Code) | ✅ Ya existe y funciona | | **🛠️ res",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "plan.md",
+        "codex/claude",
+        "cron",
+        "job",
+        "creado",
+        "próxima",
+        "ejecución",
+        "será"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:7:7": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:7:7",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 7,
+      "endLine": 7,
+      "source": "memory",
+      "snippet": "Assistant: reporte con el resultado El script ya tiene lockfiles (evita duplicados), backup de config, y rollback si algo falla. Está blindado. Para probarlo manualmente ahora mismo: ``` ./scripts/update-openclaw.sh --dry-run ``` ¿Algo más que ajustar?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "backup",
+        "scripts/update-openclaw.sh",
+        "dry-run",
+        "reporte",
+        "resultado",
+        "script",
+        "tiene",
+        "lockfiles"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:8:8": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:8:8",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 8,
+      "endLine": 8,
+      "source": "memory",
+      "snippet": "Assistant: Cron job creado ✅. La próxima ejecución será mañana 22 de mayo a las 12:00 UTC = **6:00 am El Salvador**. --- **Resumen de todo:** | Pendiente | Estado | |---|---| | **📋 PLAN.md** (sistema de planificación tipo Codex/Claude Code) | ✅ Ya existe y funciona | | **🛠️ res",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "plan.md",
+        "codex/claude",
+        "cron",
+        "job",
+        "creado",
+        "próxima",
+        "ejecución",
+        "será"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:9:9": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:9:9",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 9,
+      "endLine": 9,
+      "source": "memory",
+      "snippet": "Assistant: reporte con el resultado El script ya tiene lockfiles (evita duplicados), backup de config, y rollback si algo falla. Está blindado. Para probarlo manualmente ahora mismo: ``` ./scripts/update-openclaw.sh --dry-run ``` ¿Algo más que ajustar?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "backup",
+        "scripts/update-openclaw.sh",
+        "dry-run",
+        "reporte",
+        "resultado",
+        "script",
+        "tiene",
+        "lockfiles"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:10:10": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:10:10",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 10,
+      "endLine": 10,
+      "source": "memory",
+      "snippet": "User: Write a dream diary entry from these memory fragments: - Session: 2026-05-20 ~16:00-20:30 UTC: **Session Key**: agent:main:telegram:direct:1839693452; **Usuario**: Manuel Benitez (@joseman30); **Canal**: Telegram directo - Contexto disponible: DeepSeek V4 Flash: 1M de token",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "00-20",
+        "write",
+        "dream",
+        "diary",
+        "entry",
+        "fragments",
+        "utc",
+        "key"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:11:11": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:11:11",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 11,
+      "endLine": 11,
+      "source": "memory",
+      "snippet": "User: su propio formato (SKILL.md); Se analizaron las skills curated que serían útiles para ecommerce/marketing - Script de reinicio: Se encontró `scripts/update-openclaw.sh` (creado en sesión anterior); Se mejoró creando `scripts/restart-gateway.sh` con:; Backup automático de co",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "backup",
+        "gateway",
+        "skill.md",
+        "ecommerce/marketing",
+        "scripts/update-openclaw.sh",
+        "scripts/restart-gateway.sh",
+        "propio",
+        "formato"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:12:12": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:12:12",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 12,
+      "endLine": 12,
+      "source": "memory",
+      "snippet": "User: (primario) y V4 Pro (fallback); Se corrigió el problema de sesiones cayendo al modelo equivocado - User: Conversation context (untrusted, chronological, selected for current message): #472 Wed 2026-05-20 07:15 UTC Manuel Benitez: como ingreso al dashboard, ya que no puedo c",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "primario",
+        "pro",
+        "fallback",
+        "corrigió",
+        "problema",
+        "sesiones",
+        "cayendo",
+        "modelo"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:13:13": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:13:13",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 13,
+      "endLine": 13,
+      "source": "memory",
+      "snippet": "User: configure co Recurring themes: - 2026-05-20-1604.md - 00-20 - utc - key - agent:main:telegram:direct - usuario",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "2026-05-20-1604.md",
+        "00-20",
+        "configure",
+        "recurring",
+        "themes",
+        "utc",
+        "key",
+        "agent:main:telegram:direct"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:14:14": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:14:14",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 14,
+      "endLine": 14,
+      "source": "memory",
+      "snippet": "Assistant: The gateway hummed at 2% — a sleeping giant with a million tokens of context curled in its chest. Manuel wanted agents that wake on schedule, each with its own voice and tools, no second bot needed, just careful architecture branching from the same root. I rewrote the",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "gateway",
+        "hummed",
+        "sleeping",
+        "giant",
+        "million",
+        "tokens",
+        "context",
+        "curled"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-21.txt:15:15": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-21.txt:15:15",
+      "path": "memory/.dreams/session-corpus/2026-05-21.txt",
+      "startLine": 15,
+      "endLine": 15,
+      "source": "memory",
+      "snippet": "Assistant: against the drift of things.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-22T03:00:01.073Z",
+      "lastRecalledAt": "2026-05-22T03:00:01.073Z",
+      "queryHashes": [
+        "90ee39ac7cd8"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "against",
+        "drift",
+        "things"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:35:44": {
+      "key": "memory:memory/2026-05-20-1604.md:35:44",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 35,
+      "endLine": 44,
+      "source": "memory",
+      "snippet": "### 5. Sistema de planificación - Se creó `PLAN.md` — workflow plan-first como Codex/Claude Code - Para cambios complejos se genera plan antes de ejecutar - Estados: Propuesto → Aprobado → Ejecutando → Completado/Rollback ### 6. Configuración de modelos - Se eliminaron deepseek-chat (16K ctx) y deepseek-reasoner (obsoletos) - Solo quedan V4 Flash (primario) y V4 Pro (fallback) - Se corrigió el problema de sesiones cayendo al modelo equivocado",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T05:56:13.183Z",
+      "lastRecalledAt": "2026-05-22T05:56:13.183Z",
+      "queryHashes": [
+        "ca7a0a8ffcad"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "configuración",
+        "2026-05-20-1604.md",
+        "plan.md",
+        "plan-first",
+        "codex/claude",
+        "completado/rollback",
+        "deepseek-chat",
+        "deepseek-reasoner"
+      ]
+    },
+    "memory:memory/2026-05-20-1604.md:1:41": {
+      "key": "memory:memory/2026-05-20-1604.md:1:41",
+      "path": "memory/2026-05-20-1604.md",
+      "startLine": 1,
+      "endLine": 41,
+      "source": "memory",
+      "snippet": "# Session: 2026-05-20 ~16:00-20:30 UTC - **Session Key**: agent:main:telegram:direct:1839693452 - **Usuario**: Manuel Benitez (@joseman30) - **Canal**: Telegram directo ## Temas tratados ### 1. Contexto disponible - DeepSeek V4 Flash: 1M de tokens de contexto - DeepSeek V4 Pro: 1M de tokens (fallback) - Se explicó el uso actual (2% en sesión nueva) ### 2. Creación de agentes en OpenClaw - Explicado que NO necesita otro workspace ni otro bot de Telegram - Un solo gateway puede tener múltiples agentes con prompts, herramientas y modelos distintos - Manuel quiere 2 agentes con actividades recurrentes diarias (pendiente definir detalles) ### 3. Skills de OpenAI Codex - Se investigó https://",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T05:56:13.183Z",
+      "lastRecalledAt": "2026-05-22T06:19:45.738Z",
+      "queryHashes": [
+        "ca7a0a8ffcad",
+        "88a2df371a70"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "gateway",
+        "openai",
+        "2026-05-20-1604.md",
+        "00-20",
+        "utc",
+        "key",
+        "agent:main:telegram:direct",
+        "usuario"
+      ]
+    }
+  }
+}

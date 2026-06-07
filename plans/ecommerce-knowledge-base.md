@@ -305,7 +305,7 @@ OpenClaw VM (Proxmox)           Tu máquina local
 6. [ ] Documentar para Manuel: cómo clonar, abrir en Obsidian, hacer pull/push
 
 ### Bloque 9: Integración con OpenClaw
-**Estado**: pendiente
+**Estado**: ✅ completado
 **Depende de**: Bloques 2-7
 **Descripción**: Hacer que OpenClaw pueda usar la base de conocimiento de forma efectiva.
 
@@ -328,7 +328,7 @@ OpenClaw VM (Proxmox)           Tu máquina local
 ---
 
 ### Bloque 10: Mantenimiento y refresco
-**Estado**: pendiente
+**Estado**: ✅ completado
 **Depende de**: Bloques 2-9
 **Descripción**: Estrategia para mantener la KB actualizada sin que se vuelva obsoleta.
 
@@ -356,8 +356,7 @@ OpenClaw VM (Proxmox)           Tu máquina local
 ---
 
 ### Bloque 11: (Opcional) Skill ecommerce-tools para OpenClaw
-**Estado**: pendiente
-**Depende de**: Bloque 9
+**Estado**: 🔳 Pendiente (evaluar si es necesaria)
 **Descripción**: Crear una skill de OpenClaw que encapsule el acceso a la KB y permita consultas rápidas sin cargar todo en contexto.
 
 **Pasos**:

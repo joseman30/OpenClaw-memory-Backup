@@ -1,0 +1,39 @@
+# Secrets and credentials
+.env
+.env.*
+*.env
+.git-credentials
+credentials/
+auth-profiles.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# NPM
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Logs
+*.log
+.npm/
+
+# Dream cache (large ephemeral data)
+memory/.dreams/
+
+# Temp
+tmp/
+temp/

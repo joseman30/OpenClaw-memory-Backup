@@ -21,6 +21,7 @@ OPENCLAW_CLI="/usr/bin/openclaw"
 SYSTEMD_SERVICE="openclaw-gateway"
 LOG_FILE="${HOME}/.openclaw/logs/update.log"
 LOCK_FILE="/tmp/openclaw-update.lock"
+LONG_TASK_FLAG="/tmp/openclaw-long-task-active"
 TELEGRAM_CHAT="telegram:1839693452"   # Manuel — se usa para notificar
 
 # Colores (si el terminal los soporta)
@@ -39,6 +40,7 @@ CHANNEL="stable"
 DRY_RUN=false
 FORCE=false
 RESTART=true
+DEFER_IF_BUSY=true   # Si hay trabajo largo activo, no reinicia
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -46,6 +48,7 @@ while [[ $# -gt 0 ]]; do
         --dry-run) DRY_RUN=true; shift ;;
         --force)   FORCE=true; shift ;;
         --no-restart) RESTART=false; shift ;;
+        --no-defer) DEFER_IF_BUSY=false; shift ;;
         --help|-h)
             sed -n '3,/^$/p' "$0" | sed 's/^#//; s/^ //'
             exit 0
@@ -178,8 +181,16 @@ if [[ -z "${NEW_VERSION}" ]] || [[ "${NEW_VERSION}" == "${OLD_VERSION}"* ]]; the
     fi
 fi
 
-# ── Paso 5: Reinicio inteligente del gateway ──────────────────────────
-step "5/6 Reiniciando gateway..."
+# ── Paso 5: Verificar si hay trabajo largo activo ─────────────────────
+if ${DEFER_IF_BUSY} && [[ -f "${LONG_TASK_FLAG}" ]]; then
+    warn "Trabajo largo detectado (${LONG_TASK_FLAG}). Aplazando reinicio."
+    warn "El update se ejecutará en el próximo ciclo del cron."
+    log "⏸️  Update diferido — trabajo activo detectado."
+    exit 0
+fi
+
+# ── Paso 6: Reinicio inteligente del gateway ──────────────────────────
+step "6/6 Reiniciando gateway..."
 
 if ! ${RESTART}; then
     log "Reinicio omitido por flag --no-restart"
@@ -236,8 +247,8 @@ fi
 # Dar tiempo extra para que carguen los canales
 sleep 5
 
-# ── Paso 6: Verificar conectividad post-reinicio ──────────────────────
-step "6/6 Verificando conectividad..."
+# ── Paso 7: Verificar conectividad post-reinicio ──────────────────────
+step "7/6 Verificando conectividad..."
 
 # Esperar a que Telegram aparezca en los logs
 MAX_LOG_WAIT=20
